@@ -115,7 +115,7 @@ operation_symbols = {
     "\\bowtie": {"asciimath": ["|><|", "bowtie"], "mathml": "&bowtie;"},
     "\\circ": {"asciimath": ["@", "circ"], "mathml": "&SmallCircle;"},
     "\\oplus": {"asciimath": ["o+", "oplus"], "mathml": "&oplus;"},
-    "\\otimes": {"asciimath": ["ox", "otimes"], "mathml": "&times;"},
+    "\\otimes": {"asciimath": ["ox", "otimes"], "mathml": "&otimes;"},
     "\\odot": {"asciimath": ["o.", "odot"], "mathml": "&odot;"},
     "\\sum": {"asciimath": "sum", "mathml": "&sum;"},
     "\\prod": {"asciimath": "prod", "mathml": "&prod;"},
