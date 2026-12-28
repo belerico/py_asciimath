@@ -17,6 +17,20 @@ class TestASCIIMath2MathML(unittest.TestCase):
     def setUp(self):
         self.maxDiff = None
 
+    def test_circled_and_plain_times(self):
+        translator = ASCIIMath2MathML(log=False)
+        for symbol, entity in (
+            ("ox", "&otimes;"),
+            ("otimes", "&otimes;"),
+            ("xx", "&times;"),
+            ("times", "&times;"),
+        ):
+            with self.subTest(symbol=symbol):
+                result = translator.translate(
+                    "a " + symbol + " b", dtd=None, network=False, xml_pprint=False
+                )
+                self.assertIn("<mo>" + entity + "</mo>", result)
+
     def test_asciimath2mathml_ok_1(self):
         s = ASCIIMath2MathML(
             inplace=True, log=False, parser="lalr", lexer="contextual",
